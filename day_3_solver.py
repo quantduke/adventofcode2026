@@ -1,7 +1,6 @@
 """Day 3 AoC 2026 solver."""
 
-# from collections import Counter
-from itertools import product  # , combinations
+from itertools import product
 from scipy.spatial.distance import cdist
 import numpy as np
 
@@ -209,7 +208,6 @@ class Solver3():
 
             # find coordinate diagonals that form a square, and filter each \
             # coordinate array post-test
-
             top_left, bottom_right = self.is_square(top_left, bottom_right)
 
             # formulate full set of square coordinates
